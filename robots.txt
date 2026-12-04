@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mckennabuildersandsons.co.uk/sitemap.xml
